@@ -14,7 +14,7 @@ redirect_from:
 <img src='/images/160px-Animhorse.gif' width="256">
 -->
 
-I am currently an associate professor with the College of Computer Science and Software Engineering at Hohai University, China (where I previously served as a lecturer from 2015 to 2020). I received the B.Eng. and M.Eng. degrees from Beijing Jiaotong University, Beijing, China, in 2005 and 2007, respectively, and the Ph.D. degree from Nanyang Technological University, Singapore, in 2014. I have published more than 30 papers on image/video coding, image/video communication, and resource allocation, including in _IEEE Trans. on Mobile Computing_, _IEEE Trans. on Wireless Communications_, _IEEE Trans. on Circuits and Systems for Video Technology_, _IEEE Trans. on Cognitive Communications and Networking_, and _Signal Processing: Image Communication_.
+I am currently an associate professor with the College of Computer Science and Software Engineering at Hohai University, China (where I previously served as an assistant professor from 2015 to 2020). I received the B.Eng. and M.Eng. degrees from Beijing Jiaotong University, Beijing, China, in 2005 and 2007, respectively, and the Ph.D. degree from Nanyang Technological University, Singapore, in 2014. I have published more than 40 papers on image/video coding, image/video communication, and resource allocation, including in _IEEE Trans. on Mobile Computing_, _IEEE Trans. on Wireless Communications_, _IEEE Trans. on Circuits and Systems for Video Technology_, _IEEE Trans. on Cognitive Communications and Networking_, and _Signal Processing: Image Communication_.
 
 My research interests include **image/video coding, image/video and semantic communication, immersive videos, visual perception and applications**, etc.
 
