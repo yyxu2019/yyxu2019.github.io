@@ -31,8 +31,8 @@ Publications
 
 **Selected Conference Papers**
 1. Xueqin Chen, Yuanyuan Xu*, Kun Zhu, “PGTS: Perceptual Geometric Time Scheduling for Fast Diffusion Sampling”, in _Proc. of 2026 International Joint Conference on Neural Networks (IJCNN)_, Jun. 21–26, 2026, Maastricht, The Netherlands.
-1.Xingyu Dai, Yuanyuan Xu*, Kun Zhu, “Semantic Importance-Based Deep Image Compression Using Diffusion Model”, in _Proc. of 29th International Conference on Neural Information Processing (ICONIP)_, Nov. 20-24, 2025, Okinawa, Japan.
-3. Haoxuan Xiong, Yuanyuan Xu*, Qinyi Zheng, Kun Zhu, “Feature Compression with Spatial Reduction and Hyperprior Enhancement for Collaborative Intelligences”, in _Proc. of International Conference on Wireless Algorithms, Systems, and Applications (WASA)_, vol. 15688, June 24-26, 2025, Tokyo, Japan. 
+1. Xingyu Dai, Yuanyuan Xu*, Kun Zhu, “Semantic Importance-Based Deep Image Compression Using Diffusion Model”, in _Proc. of 29th International Conference on Neural Information Processing (ICONIP)_, Nov. 20-24, 2025, Okinawa, Japan.
+1.  Haoxuan Xiong, Yuanyuan Xu*, Qinyi Zheng, Kun Zhu, “Feature Compression with Spatial Reduction and Hyperprior Enhancement for Collaborative Intelligences”, in _Proc. of International Conference on Wireless Algorithms, Systems, and Applications (WASA)_, vol. 15688, June 24-26, 2025, Tokyo, Japan. 
 1. Xi Gu, Yuanyuan Xu*, and Kun Zhu, "Semantic Importance-Based Deep Image Compression Using A Generative Approach," in _Proc. of 30th International Conference on Multimedia Modeling (MMM 2024)_, Jan. 29-Feb. 2, 2024, Amsterdam, Netherlands.
 1. Hui Chen and Yuanyuan Xu*, "Video Coding for Machines Based on Motion Assisted Saliency Analysis," in _Proc. of International Conference on Image and Graphics (ICIG 2023)_, Sept. 22-24, 2023, Nanjing, China.
 1. Yuanyuan Xu* and Haolun Lan (本科生), "Image Compression for Machines Using Boundary-Enhanced Saliency," in _Proc. of ACM Multimedia Asia (MMAsia 2022)_, Dec. 13-16, 2022, Tokyo, Japan.
